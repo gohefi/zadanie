@@ -6,8 +6,8 @@
 
 ## Глоссарий
 
-- 304: coverage
-- 306: ruff
+- 302: validation
+- 308: harness
 
 ## Ответственность
 

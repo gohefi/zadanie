@@ -2,8 +2,8 @@
 
 ## Глоссарий
 
-- 406: copyleft
-- 408: prompt-injection
+- 401: SBOM
+- 402: provenance
 
 ## Сообщение об уязвимости
 

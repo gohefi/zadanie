@@ -24,5 +24,5 @@ python3 app.py
 
 ## Глоссарий
 
-- 103: attention
-- 105: MCP
+- 106: JSON
+- 109: temperature
