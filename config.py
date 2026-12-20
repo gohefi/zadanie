@@ -1,1 +1,3 @@
-API_TOKEN = "DEMO_ONLY_NOT_A_REAL_SECRET_2026"
+import os
+
+API_TOKEN = os.getenv("API_TOKEN")
